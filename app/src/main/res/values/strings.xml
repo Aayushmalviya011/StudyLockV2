@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">StudyLock V2</string>
+    <string name="accessibility_description">StudyLock checks foreground app changes during a focus session and returns you to the study dashboard if a non-allowed app opens.</string>
+</resources>
